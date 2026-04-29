@@ -30,10 +30,9 @@ I have also removed a superfluous dependency from the parser.
 It still requires `parsec`, which is included in all modern GHC installs.
 
 The master branch has been updated so it will compile and run correctly
-under recent GHC.  GitHub Action tests are added to verify this for
-a selection of GHC versions (8.0, 9.4, 9.6, 9.8, 9.10, and 9.12).
-No attempt has been made to maintain the code other than to make
-it work.
+under recent GHC.  GitHub Action tests verify this for a selection
+of recent GHC versions.  No attempt has been made to maintain the
+code other than to make it work.
 
 GHC versions 9.8 and later will emit `-Wx-partial` compilation
 warnings, which are inconsequential.
@@ -43,9 +42,9 @@ warnings, which are inconsequential.
 
 The first version of this code was written in
 [OCaml](https://ocaml.org/) in the fall of 2004.  In January 2005,
-I undertook to rewrite it in Haskell, my first serious attempt
-to use the language, which had thitherto intimidated me.  I was
-very happy with the change and have stuck with Haskell ever since.
+I undertook to rewrite it in Haskell, my first serious attempt to use
+the language, which had thitherto intimidated me.  I was very happy
+with the change and made the move to Haskell.
 
 I used [Darcs](http://darcs.net/) for revision control.  The final,
 published version is dated December 16, 2008 22:43 PST.
