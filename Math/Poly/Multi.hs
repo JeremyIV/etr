@@ -122,5 +122,5 @@ evalAts (P ms) ps =
 -- | Simple utility function gives one more than the index of the largest
 --   variable in a polynomial.
 numVars :: MPoly a -> Int
-numVars = maximum . map (length . snd) . terms
+numVars = maximum . (0 :) . map (length . snd) . terms
 
